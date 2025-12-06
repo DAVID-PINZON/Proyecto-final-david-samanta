@@ -1,0 +1,275 @@
+<link href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" rel="stylesheet" />
+<script type="module">
+	import { createChat } from 'https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js';
+
+	createChat({
+		webhookUrl: 'https://david-pinzon.app.n8n.cloud/webhook/94329112-7161-431c-a3c6-eb44d3da651d/chat'
+	});
+</script>
+
+
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LinguaLab – Universidad Global Europea</title>
+
+    <style>
+        /* ------------------ PALETA RECREATIVA PREMIUM ------------------ */
+        :root {
+            --azul: #0d1b4c;
+            --morado: #5b2cff;
+            --rosa: #ff4fa3;
+            --dorado: #e3b34b;
+            --fondo: #f5f6fa;
+        }
+
+        /* ------------------ BASE ------------------ */
+        body {
+            margin: 0;
+            background: var(--fondo);
+            font-family: Arial, sans-serif;
+            color: #222;
+        }
+
+        h1, h2, h3 {
+            margin: 0;
+            font-weight: 800;
+        }
+
+        section {
+            padding: 70px 20px;
+            max-width: 1250px;
+            margin: auto;
+        }
+
+        /* ------------------ HERO ------------------ */
+        .hero {
+            background: linear-gradient(135deg, var(--morado), var(--rosa));
+            color: white;
+            text-align: center;
+            padding: 150px 20px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::after {
+            content: "";
+            position: absolute;
+            top: -40px;
+            right: -40px;
+            width: 300px;
+            height: 300px;
+            background: rgba(255,255,255,0.15);
+            border-radius: 50%;
+            animation: float 6s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(20px); }
+            100% { transform: translateY(0px); }
+        }
+
+        .hero h1 {
+            font-size: 3.3rem;
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            margin: 20px auto;
+            max-width: 800px;
+        }
+
+        .btn-primary {
+            background: var(--dorado);
+            padding: 16px 36px;
+            color: var(--azul);
+            font-weight: bold;
+            border-radius: 40px;
+            text-decoration: none;
+            font-size: 1.2rem;
+            transition: 0.3s;
+        }
+
+        .btn-primary:hover {
+            background: #c99832;
+        }
+
+        /* ------------------ CARDS RECREATIVOS ------------------ */
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 18px;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+            border: 3px solid transparent;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            border-color: var(--rosa);
+        }
+
+        .card h3 {
+            color: var(--morado);
+        }
+
+        /* ------------------ SECCIÓN UNIVERSIDAD ------------------ */
+        .uni-block {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            margin-top: 30px;
+        }
+
+        .program-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .program-card {
+            background: var(--azul);
+            padding: 25px;
+            color: white;
+            border-radius: 15px;
+            transition: 0.3s;
+        }
+
+        .program-card:hover {
+            background: var(--morado);
+        }
+
+        /* ------------------ FORMULARIO ------------------ */
+        .form-box {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+        }
+
+        iframe {
+            width: 100%;
+            min-height: 900px;
+            border: none;
+            border-radius: 10px;
+        }
+
+        /* ------------------ FOOTER ------------------ */
+        footer {
+            background: var(--azul);
+            text-align: center;
+            color: white;
+            padding: 35px 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HERO -->
+    <section class="hero">
+        <h1>LinguaLab – Plataforma de Prácticas Multilingües</h1>
+        <p>Una experiencia lingüística moderna, creativa y global para estudiantes internacionales.</p>
+        <a href="#registro" class="btn-primary">¡Quiero unirme!</a>
+    </section>
+
+    <!-- ¿Qué es LinguaLab? -->
+    <section>
+        <h2 style="color: var(--azul);">¿Qué es LinguaLab?</h2>
+        <p style="font-size: 1.2rem; line-height: 1.8;">
+            LinguaLab es un espacio innovador creado por la <strong>Universidad Global Europea</strong> para que los 
+            estudiantes internacionales desarrollen habilidades lingüísticas de forma divertida, guiada y efectiva.
+            Con actividades recreativas, IA integrada y retos dinámicos, LinguaLab transforma el aprendizaje en una 
+            experiencia social, interactiva y memorable.
+        </p>
+    </section>
+
+    <!-- Universidad -->
+    <section>
+        <h2 style="color: var(--azul);">Universidad Global Europea</h2>
+
+        <div class="uni-block">
+            <p style="font-size: 1.15rem; line-height: 1.8;">
+                La <strong>UGE</strong> es una institución de prestigio internacional, líder en innovación, programas globales,
+                acreditaciones de alto nivel y una comunidad estudiantil multicultural.
+            </p>
+
+            <div class="program-grid">
+                <div class="program-card">
+                    <h3>Humanidades Globales</h3>
+                    <p>Lingüística, Estudios Interculturales, Traducción y Comunicación.</p>
+                </div>
+                <div class="program-card">
+                    <h3>Innovación y Tecnología</h3>
+                    <p>IA, Ciencia de Datos, Ingeniería Digital y Transformación Global.</p>
+                </div>
+                <div class="program-card">
+                    <h3>Ciencias Sociales</h3>
+                    <p>Relaciones Internacionales, Psicología Social y Estudios Europeos.</p>
+                </div>
+                <div class="program-card">
+                    <h3>Movilidad Internacional</h3>
+                    <p>Intercambios, becas, estancias culturales y convenios globales.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Actividades -->
+    <section>
+        <h2 style="color: var(--azul);">Actividades y beneficios</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>🎤 Retos semanales</h3>
+                <p>Desafíos creativos de conversación con escenarios reales.</p>
+            </div>
+
+            <div class="card">
+                <h3>👥 Tutorías personalizadas</h3>
+                <p>Acompañamiento académico con especialistas.</p>
+            </div>
+
+            <div class="card">
+                <h3>📚 Recursos premium</h3>
+                <p>Material descargable, guías exclusivas y prácticas interactivas.</p>
+            </div>
+
+            <div class="card">
+                <h3>🤖 Asistente 24/7</h3>
+                <p>Soporte inmediato gracias a inteligencia artificial.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registro -->
+    <section id="registro">
+        <h2 style="color: var(--azul);">Registro</h2>
+        <div class="form-box">
+            <!-- Formulario correcto incrustado -->
+            <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSdftmdmMINCZmzgKUiLsEeUKqvJkkcdJPBWhBf9J48nsK7SKw/viewform?usp=sharing&ouid=101707804630733853455">
+            </iframe>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        Universidad Global Europea · Prototipo académico del curso de Automatización de Procesos.
+    </footer>
+
+</body>
+</html>
